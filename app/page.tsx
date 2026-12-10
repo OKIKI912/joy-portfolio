@@ -1,103 +1,226 @@
 import Image from "next/image";
 
+const skills = [
+  "Financial Reporting",
+  "Bookkeeping",
+  "Financial Statement Recording",
+  "Administrative Management",
+  "Record Keeping",
+  "Documentation",
+  "Leadership",
+  "Team Coordination",
+  "Content Creation",
+];
+
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <main>
+      <nav className="navbar">
+        <a href="#" className="logo">JOY<span>.</span></a>
+        <div className="nav-links">
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact" className="nav-button">Contact Me</a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
+      </nav>
+
+      <section className="hero">
+        <div className="hero-content">
+          <p className="eyebrow">ACCOUNTANCY • FINANCE • LEADERSHIP</p>
+          <h1>Oyewole Joy <span>Rachael.</span></h1>
+          <h2>Future Chartered Accountant & Aspiring Entrepreneur.</h2>
+          <p className="hero-description">
+            Passionate about financial reporting, bookkeeping and business
+            management. Committed to continuous learning, professional
+            excellence and meaningful impact.
+          </p>
+          <div className="hero-actions">
+            <a href="#about" className="primary-button">Explore My Profile</a>
+            <a href="#contact" className="secondary-button">Get In Touch ↗</a>
+          </div>
+          <div className="hero-note">
+            <span>HND 2 ACCOUNTANCY</span>
+            <span>THE POLYTECHNIC, IBADAN</span>
+          </div>
+        </div>
+
+        <div className="hero-image">
+          <div className="image-frame">
+            <Image
+              src="/images/joy.jpg"
+              alt="Oyewole Joy Rachael"
+              fill
+              priority
+              sizes="(max-width: 768px) 85vw, 45vw"
+              className="portrait"
+            />
+          </div>
+          <div className="image-caption">
+            <span>JOY RACHEL</span>
+            <small>ACCOUNTANCY & FINANCE</small>
+          </div>
+        </div>
+      </section>
+
+      <section className="intro-strip">
+        <span>PROFESSIONAL IDENTITY</span>
+        <span>ACADEMIC EXCELLENCE</span>
+        <span>LEADERSHIP</span>
+        <span>CONTINUOUS GROWTH</span>
+      </section>
+
+      <section className="section about-section" id="about">
+        <div className="section-label">01 / ABOUT ME</div>
+        <div className="section-content">
+          <h2>Driven by purpose.<br /><span>Defined by growth.</span></h2>
+          <p>
+            I am Oyewole Joy Rachael, an HND 2 Accountancy student at
+            The Polytechnic, Ibadan, with a strong interest in accounting,
+            finance and business management.
+          </p>
+          <p>
+            I have developed a foundation in financial reporting,
+            bookkeeping and financial statement recording. Beyond academics,
+            I serve as a choir mistress and contribute to administrative
+            management and content creation.
+          </p>
+          <p>
+            My ambition is to become a Chartered Accountant, build a
+            successful business and continue developing professionally.
+          </p>
+        </div>
+      </section>
+
+      <section className="section education-section" id="education">
+        <div className="section-label">02 / EDUCATION</div>
+        <div className="section-content">
+          <h2>Academic <span>Journey.</span></h2>
+          <div className="timeline">
+            <div className="timeline-item">
+              <span className="timeline-dot" />
+              <div>
+                <small>HND • IN VIEW</small>
+                <h3>Higher National Diploma in Accountancy</h3>
+                <p>The Polytechnic, Ibadan</p>
+              </div>
+            </div>
+            <div className="timeline-item">
+              <span className="timeline-dot" />
+              <div>
+                <small>COMPLETED</small>
+                <h3>National Diploma in Accountancy</h3>
+                <p>Lagos State Polytechnic</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section experience-section" id="experience">
+        <div className="section-label">03 / EXPERIENCE & LEADERSHIP</div>
+        <div className="section-content">
+          <h2>Experience that <span>shapes me.</span></h2>
+          <div className="cards">
+            <article className="info-card">
+              <span>01</span>
+              <h3>Administrator</h3>
+              <p className="card-subtitle">Grandstar College</p>
+              <p>
+                Managed administrative duties, official records,
+                documentation and coordination of daily activities.
+              </p>
+            </article>
+            <article className="info-card">
+              <span>02</span>
+              <h3>Choir Mistress</h3>
+              <p className="card-subtitle">Leadership & Coordination</p>
+              <p>
+                Led choir activities, coordinated rehearsals and
+                supported musical performances.
+              </p>
+            </article>
+            <article className="info-card">
+              <span>03</span>
+              <h3>Course Representative</h3>
+              <p className="card-subtitle">Financial Management</p>
+              <p>
+                Served as course representative, supporting communication
+                and coordination among students.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="section skills-section" id="skills">
+        <div className="section-label">04 / PROFESSIONAL SKILLS</div>
+        <div className="section-content">
+          <h2>What I <span>bring to the table.</span></h2>
+          <p className="section-description">
+            Skills and capabilities developed through academic learning,
+            leadership and practical experience.
+          </p>
+          <div className="skill-list">
+            {skills.map((skill) => (
+              <span key={skill}>{skill}</span>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section achievements-section">
+        <div className="section-label">05 / RECOGNITION</div>
+        <div className="section-content">
+          <h2>Achievements & <span>Recognition.</span></h2>
+          <div className="award-card">
+            <div className="award-icon">✦</div>
+            <div>
+              <h3>Best Student Award</h3>
+              <p>Recognition of academic performance and excellence.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="career-section">
+        <p className="eyebrow">LOOKING AHEAD</p>
+        <h2>Building a future in <span>accounting and business.</span></h2>
+        <p>
+          Working towards professional certification through ICAN or ACCA,
+          specialising in financial reporting and bookkeeping, and
+          establishing a successful business.
+        </p>
+      </section>
+
+      <section className="contact-section" id="contact">
+        <p className="eyebrow">LET'S CONNECT</p>
+        <h2>Opportunities begin <span>with a conversation.</span></h2>
+        <p>
+          Open to internships, mentorship, professional training
+          and meaningful collaborations.
+        </p>
+        <a href="mailto:Oyewolemary225@gmail.com" className="primary-button">
+          Send Me an Email ↗
         </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+        <div className="contact-details">
+          <a href="mailto:Oyewolemary225@gmail.com">Oyewolemary225@gmail.com</a>
+          <a href="tel:09055136745">09055136745</a>
+          <span>Ibadan, Oyo State, Nigeria</span>
+        </div>
+        <div className="social-links">
+          <a href="https://www.tiktok.com/@endlessjoy02" target="_blank">TikTok ↗</a>
+          <a href="https://www.facebook.com/" target="_blank">Facebook ↗</a>
+          <a href="https://www.snapchat.com/add/e_joy02" target="_blank">Snapchat ↗</a>
+        </div>
+      </section>
+
+      <footer>
+        <a href="#" className="logo">JOY<span>.</span></a>
+        <p>© {new Date().getFullYear()} Oyewole Joy Rachael. All rights reserved.</p>
+        <span>Designed with purpose.</span>
       </footer>
-    </div>
+    </main>
   );
 }
