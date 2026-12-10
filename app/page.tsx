@@ -195,7 +195,7 @@ export default function Home() {
       </section>
 
       <section className="contact-section" id="contact">
-        <p className="eyebrow">LET'S CONNECT</p>
+        <p className="eyebrow">LET&apos;S CONNECT</p>
         <h2>Opportunities begin <span>with a conversation.</span></h2>
         <p>
           Open to internships, mentorship, professional training
